@@ -1,0 +1,12 @@
+/target
+/data
+*.db
+*.db-shm
+*.db-wal
+.pmat/
+lcov.info
+# Private development material: planning, specs, decision records, agent notes, scratch.
+/.dev/
+/tmp/
+/.claude/
+

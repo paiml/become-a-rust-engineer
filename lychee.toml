@@ -1,0 +1,4 @@
+# These sites block automated checks. Look at them in a browser now and then.
+exclude = ['^https://www\.oreilly\.com/']
+max_retries = 3
+timeout = 30
