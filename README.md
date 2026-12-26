@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ds500.paiml.com/guides/become-a-rust-engineer/"><img src="resources/become-a-rust-engineer.png" alt="Banner" /></a>
+  <a href="https://ds500.paiml.com/guides/become-a-rust-engineer/"><img src="resources/become-rust-engineer.png" alt="Banner" /></a>
 </p>
 
 A free, step-by-step guide to becoming a Rust engineer. 8 steps, with guidance, free resources, projects, books, and cloud guidance. What to learn, in what order, what to build, and how to show it. 
