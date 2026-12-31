@@ -8,6 +8,16 @@ Starting is challenging, and things are getting more complex as they evolve quic
 
 **Learning new skills will make you more valuable and set you apart.**
 
+<details>
+  <summary>Worried about AI? Find out more 👉</summary>
+
+  Although you can technically ask AI to build you (almost) anything, you are still responsible to understand what you are doing and
+  its outcome. By knowing what AI is building you are extremely more valuable than someone blindly clicking on an accept button.
+
+  Are you looking to better navigate your learning journey? [Here is a FREE guide that we use on reinventing yourself](https://ds500.paiml.com/guides/reinvent). 
+
+</details>
+
 
 ## What it takes
 
