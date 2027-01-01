@@ -17,7 +17,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Share of paid links
-        run: python3 scripts/check_paid_links.py
+        run: |
+          rustc --edition 2021 scripts/check_paid_links.rs -o "$RUNNER_TEMP/check_paid_links"
+          "$RUNNER_TEMP/check_paid_links"
       - name: Broken links
         if: always()
         uses: lycheeverse/lychee-action@v2

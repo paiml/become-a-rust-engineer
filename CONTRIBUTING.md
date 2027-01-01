@@ -30,7 +30,7 @@ If you made it, say so in the pull request. That's fine, and we want to know.
 
 ## Our own rule on paid links
 
-At most 20% of the links in this guide can point to paid content made by us, and we aim for less than 10%. A check runs on every pull request. You can run it with `python3 scripts/check_paid_links.py`.
+At most 20% of the links in this guide can point to paid content made by us, and we aim for less than 10%. A check runs on every pull request. You can run it from the repository root with `rustc --edition 2021 scripts/check_paid_links.rs -o /tmp/check_paid_links && /tmp/check_paid_links`.
 
 ## Style
 
