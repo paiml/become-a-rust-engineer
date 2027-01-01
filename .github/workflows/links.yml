@@ -1,4 +1,4 @@
-name: Links
+name: gate
 
 on:
   push:
