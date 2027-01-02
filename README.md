@@ -4,15 +4,17 @@
 
 A free, step-by-step guide to becoming a Rust engineer. 8 steps, with guidance, free resources, projects, books, and cloud guidance. What to learn, in what order, what to build, and how to show it. 
 
+**Don't just use AI. Verifying it with new skills will make you more valuable and set you apart.**
+
 Starting is challenging, and things are getting more complex as they evolve quicker. AI, tooling, new languages, they are all complications you must navigate. This guide helps you with guidance throughout. 
 
-**Learning new skills will make you more valuable and set you apart.**
-
 <details>
-  <summary>Worried about AI? Find out more 👉</summary>
+  <summary><b>Worried about AI? Find out more 👉</b></summary>
 
   Although you can technically ask AI to build you (almost) anything, you are still responsible to understand what you are doing and
   its outcome. By knowing what AI is building you are extremely more valuable than someone blindly clicking on an accept button.
+
+  **Managing and verifying AI output is essential**
 
   Are you looking to better navigate your learning journey? [Here is a FREE guide that we use on reinventing yourself](https://ds500.paiml.com/guides/reinvent). 
 
